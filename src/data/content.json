@@ -1,6 +1,6 @@
 {
   "site": {
-    "name": "Lions Club of Colombo Host",
+    "name": "Lions Club of Colombo HOST",
     "shortName": "Colombo Host Lions",
     "tagline": "The first Lions Club in Sri Lanka",
     "motto": "We Serve",
@@ -505,5 +505,9 @@
     "gallery": "https://unsplash.com/photos/3Y2e4HSWX5M/download?w=1400",
     "join": "https://unsplash.com/photos/kylBMLIliWM/download?w=1400",
     "contact": "https://unsplash.com/photos/EFIR2G8-UjE/download?w=1400"
+  },
+  "_meta": {
+    "updatedAt": "2026-12-04T02:52:35.673Z",
+    "updatedBy": "ashan@arctictechnologies.org.lk"
   }
 }
