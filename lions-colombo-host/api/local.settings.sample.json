@@ -1,0 +1,16 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AzureWebJobsStorage": "",
+    "ADMIN_EMAILS": "president@example.com,secretary@example.com",
+    "GITHUB_TOKEN": "<fine-grained PAT with Contents: read & write on this repo>",
+    "GITHUB_REPO": "<owner>/<repo>",
+    "GITHUB_BRANCH": "main",
+    "CONTENT_ROOT": "src",
+    "ACS_CONNECTION_STRING": "endpoint=https://<your-acs>.communication.azure.com/;accesskey=<key>",
+    "ACS_SENDER": "DoNotReply@<your-managed-domain>.azurecomm.net",
+    "CLUB_INBOX": "colombohostlions@example.com",
+    "SEND_CONFIRMATION": "false"
+  }
+}

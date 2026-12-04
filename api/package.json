@@ -1,0 +1,15 @@
+{
+  "name": "lions-colombo-host-api",
+  "version": "1.0.0",
+  "description": "Azure Functions API for the Lions Club of Colombo Host website (contact email + admin CMS)",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.5.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

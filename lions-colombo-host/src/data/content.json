@@ -1,0 +1,509 @@
+{
+  "site": {
+    "name": "Lions Club of Colombo Host",
+    "shortName": "Colombo Host Lions",
+    "tagline": "The first Lions Club in Sri Lanka",
+    "motto": "We Serve",
+    "foundedYear": 1958,
+    "foundedDate": "15 April 1958",
+    "district": "District 306 A1 · Sri Lanka",
+    "meeting": "3rd Wednesday or Friday of the month · 8.00 pm · at members' residences",
+    "email": "",
+    "phone": "",
+    "address": "Colombo, Sri Lanka",
+    "mapQuery": "Colombo, Sri Lanka",
+    "lumaCalendar": "",
+    "socials": {
+      "facebook": "https://www.facebook.com/colombohostlion",
+      "instagram": "",
+      "youtube": "",
+      "linkedin": "",
+      "x": "",
+      "whatsapp": ""
+    }
+  },
+  "home": {
+    "heroEyebrow": "Sri Lanka's first Lions Club · Since 1958",
+    "heroTitle": "Where there's a need,",
+    "heroHighlight": "there's a Lion.",
+    "heroText": "For more than six decades, neighbours, doctors, business people and friends have given their time to restore sight, bring clean water and give children hope. One light, passed from hand to hand.",
+    "heroImage": "https://unsplash.com/photos/kylBMLIliWM/download?w=1200",
+    "legacyTitle": "A promise made in 1958, still kept today",
+    "legacyText": "Inaugurated in April 1958, Colombo Lions Club, now the Lions Club of Colombo Host, became the very first Lions Club in Sri Lanka. Our first project put 500 white canes into the hands of the sight-impaired, and our members successfully lobbied for the law that protects every white-cane user on our roads today.\n\nSince then we have gifted Sri Lanka its first Eye Bank, restored sight through cataract surgeries, brought pipe-borne water to rural villages, trained young women in our sewing school and raised generations of young leaders through our Leo Club.",
+    "legacyImage": "https://unsplash.com/photos/I8zzNJZKlXQ/download?w=1200",
+    "quote": "Will you not constitute yourselves Knights of the Blind in this crusade against darkness?",
+    "quoteAuthor": "Helen Keller · Lions International Convention, 1925",
+    "ctaTitle": "Lend a hand. Light a life.",
+    "ctaText": "Join 1.4 million Lions worldwide and become part of a Sri Lankan family of service that began in 1958. No experience needed, just a big heart.",
+    "heroNote": "68 years of kindness",
+    "heroImage2": "https://unsplash.com/photos/PmxC4WV97D0/download?w=900",
+    "heroImage3": "https://unsplash.com/photos/Y0D5L-qKUcw/download?w=900"
+  },
+  "stats": [
+    {
+      "value": 1958,
+      "suffix": "",
+      "label": "Year we were chartered",
+      "icon": "flag",
+      "plain": true
+    },
+    {
+      "value": 500,
+      "suffix": "",
+      "label": "White canes in our first project",
+      "icon": "cane"
+    },
+    {
+      "value": 1000,
+      "suffix": "+",
+      "label": "Lives reached through Sight for 1000",
+      "icon": "eye"
+    },
+    {
+      "value": 70,
+      "suffix": "+",
+      "label": "Rural families given pipe-borne water",
+      "icon": "water"
+    },
+    {
+      "value": 1,
+      "suffix": "st",
+      "label": "Eye Bank in Sri Lanka (1962)",
+      "icon": "heart"
+    },
+    {
+      "value": 1.4,
+      "suffix": "M",
+      "label": "Lions serving worldwide",
+      "icon": "globe",
+      "decimals": 1
+    }
+  ],
+  "about": {
+    "intro": "We are the pioneers of Lionism in Sri Lanka: business people, doctors, professionals and friends bound by a single promise: We Serve.",
+    "story": "Colombo Lions Club, now known as the Lions Club of Colombo Host, was inaugurated in April 1958 as the first Lions Club in Sri Lanka, a member of Lions Clubs International, the world's largest service club organisation.\n\nThe first project of this pioneering club introduced the White Cane to assist the blind, with 500 white canes distributed to the sight-impaired. More importantly, the club lobbied successfully for legislation making it an offence for motor traffic not to give safe passage to any person using a white cane, enacted on 13th February 1959 as part of the Motor Traffic Act.\n\nLater came the first Eye Bank in Sri Lanka, gifted to the National Eye Hospital in 1962, a weekly medical clinic staffed by our doctor members, the Sight for 1000 programme, a chalet at the Camilla School, the Lions Quiz Night, a sewing school for underprivileged young women and the Gift of Sight cataract programme launched in our 50th year.\n\nBehind it all stand the Lion Ladies, the strong and silent backbone of our club and our leading fundraisers, and our pride, the Leo Club of Colombo Host.",
+    "image": "https://unsplash.com/photos/2k4btQ4o4E4/download?w=1200",
+    "emblemText": "A gold letter L on a purple field, flanked by two lion profiles facing away from each other: proud of the past and confident of the future.",
+    "colorsText": "Purple stands for loyalty and integrity of mind and heart. Gold stands for sincerity of purpose, purity in life and generosity toward humanity."
+  },
+  "timeline": [
+    {
+      "year": "1917",
+      "title": "Lions Clubs International is born",
+      "text": "Chicago business leader Melvin Jones asks a simple question: what if people put their talents to work improving their communities? The Association of Lions Clubs is founded on 7 June 1917.",
+      "image": "",
+      "featured": false
+    },
+    {
+      "year": "1925",
+      "title": "Knights of the Blind",
+      "text": "Helen Keller challenges Lions to become \"Knights of the Blind in the crusade against darkness\", a calling that would shape our own first project decades later.",
+      "image": "",
+      "featured": false
+    },
+    {
+      "year": "1958",
+      "title": "Sri Lanka's first Lions Club",
+      "text": "Colombo Lions Club is inaugurated in April 1958 (founding date 15 April 1958), bringing Lionism to Sri Lanka for the very first time.",
+      "image": "https://unsplash.com/photos/I8zzNJZKlXQ/download?w=800",
+      "featured": true
+    },
+    {
+      "year": "1959",
+      "title": "The White Cane law",
+      "text": "After distributing 500 white canes, the club lobbies for legal protection of the blind. On 13 February 1959 it becomes law: motor traffic must give safe passage to anyone carrying a white cane.",
+      "image": "https://unsplash.com/photos/FnWt8RzR6_4/download?w=800",
+      "featured": true
+    },
+    {
+      "year": "1962",
+      "title": "Sri Lanka's first Eye Bank",
+      "text": "The club gifts the country's first Eye Bank to the National Eye Hospital, later strengthened by the Eye Donation Society of the late Lion Dr. Hudson Silva into an internationally renowned cornea resource.",
+      "image": "https://unsplash.com/photos/yUkydRRjegg/download?w=800",
+      "featured": true
+    },
+    {
+      "year": "1990s",
+      "title": "Sight for 1000",
+      "text": "A large-scale programme restoring and protecting the sight of a thousand people across the island.",
+      "image": "",
+      "featured": false
+    },
+    {
+      "year": "2008",
+      "title": "50 years: the Gift of Sight",
+      "text": "In our golden jubilee year we launch the Gift of Sight, sponsoring cataract operations so underprivileged people can see again. We also sponsor a water system bringing pipe-borne drinking water to a village in Pannila.",
+      "image": "https://unsplash.com/photos/Y0D5L-qKUcw/download?w=800",
+      "featured": true
+    },
+    {
+      "year": "2017",
+      "title": "60 years of We Serve",
+      "text": "Stepping into our 60th year with our biggest service project to date, Hope for Children, and a new mission to bring pipe-borne water to over 70 rural families.",
+      "image": "https://unsplash.com/photos/x4ko3InaRvE/download?w=800",
+      "featured": false
+    },
+    {
+      "year": "Today",
+      "title": "The roar continues",
+      "text": "We march forward with purpose, mindful of the changing landscape of Lions service in the next century. Our work is not yet done.",
+      "image": "",
+      "featured": false
+    }
+  ],
+  "mission": {
+    "mission": "To empower Lions clubs, volunteers and partners to improve health and well-being, strengthen communities and support those in need through humanitarian service and grants that impact lives globally, and to encourage peace and international understanding.",
+    "vision": "To be the global leader in community and humanitarian service, and, here at home, to remain the proud standard-bearer of Lionism in Sri Lanka.",
+    "motto": "We Serve",
+    "promise": "Unselfish service to others. No club shall hold out the financial betterment of its members as its object.",
+    "pillars": [
+      {
+        "title": "Vision",
+        "text": "From 500 white canes to Sri Lanka's first Eye Bank and thousands of cataract surgeries, sight is the heart of our story.",
+        "icon": "eye"
+      },
+      {
+        "title": "Clean Water",
+        "text": "Pipe-borne drinking water for rural villages: health, dignity and time given back to families.",
+        "icon": "water"
+      },
+      {
+        "title": "Children & Youth",
+        "text": "Hope for Children, the Camilla School chalet and the Leo Club: investing in the next generation.",
+        "icon": "child"
+      },
+      {
+        "title": "Health",
+        "text": "Weekly clinics, health camps and medical outreach led by our doctor members.",
+        "icon": "medical"
+      },
+      {
+        "title": "Empowering Women",
+        "text": "Our sewing school gives underprivileged young women a skill, an income and independence.",
+        "icon": "spark"
+      },
+      {
+        "title": "Community",
+        "text": "Fellowship, fundraising and friendship that bind Colombo's leaders to the people they serve.",
+        "icon": "hands"
+      }
+    ]
+  },
+  "causes": [
+    {
+      "title": "Vision & Eye Care",
+      "text": "Cataract surgeries, eye camps, the Eye Bank legacy and white-cane advocacy.",
+      "icon": "eye"
+    },
+    {
+      "title": "Water & Sanitation",
+      "text": "Designing and building water systems for villages without safe drinking water.",
+      "icon": "water"
+    },
+    {
+      "title": "Children",
+      "text": "Hope for Children and long-term support for schools and child welfare.",
+      "icon": "child"
+    },
+    {
+      "title": "Health Camps",
+      "text": "Free medical clinics and screening camps, serving thousands over the decades.",
+      "icon": "medical"
+    },
+    {
+      "title": "Skills for Women",
+      "text": "A sewing school that trains underprivileged young women for a livelihood.",
+      "icon": "spark"
+    },
+    {
+      "title": "Youth Leadership",
+      "text": "Sponsoring the Leo Club of Colombo Host: tomorrow's Lions, serving today.",
+      "icon": "star"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Hope for Children",
+      "category": "Children",
+      "year": "Ongoing",
+      "status": "Ongoing",
+      "summary": "Our biggest service project to date, giving vulnerable children care, education and a brighter future.",
+      "story": "Hope for Children is the largest service undertaking in our club's history. Through it, our members work hand in hand with partners to give children in need the support, care and opportunities every child deserves.\n\nAdmins: replace this text with the latest project details, figures and photos.",
+      "image": "https://unsplash.com/photos/PmxC4WV97D0/download?w=1000",
+      "beneficiaries": "Children in need",
+      "featured": true
+    },
+    {
+      "title": "Water for 70 Families",
+      "category": "Water",
+      "year": "2017",
+      "status": "Ongoing",
+      "summary": "Bringing pipe-borne drinking water to over 70 families in rural Sri Lanka.",
+      "story": "Clean water changes everything: health, school attendance and hours of a mother's day. Building on our earlier water system at Pannila, this project brings pipe-borne water to more than 70 rural families.",
+      "image": "https://unsplash.com/photos/x4ko3InaRvE/download?w=1000",
+      "beneficiaries": "70+ families",
+      "featured": true
+    },
+    {
+      "title": "Gift of Sight",
+      "category": "Vision",
+      "year": "2008 – present",
+      "status": "Ongoing",
+      "summary": "Sponsoring cataract operations so underprivileged people can see again.",
+      "story": "Launched in our 50th year, the Gift of Sight programme is dedicated to helping underprivileged people have their sight restored by sponsoring their cataract operations, continuing the Lions' century-old promise to be Knights of the Blind.",
+      "image": "https://unsplash.com/photos/Y0D5L-qKUcw/download?w=1000",
+      "beneficiaries": "Cataract patients",
+      "featured": true
+    },
+    {
+      "title": "The White Cane Law",
+      "category": "Vision",
+      "year": "1958 – 1959",
+      "status": "Completed",
+      "summary": "500 white canes distributed, and a national law protecting the blind on our roads.",
+      "story": "Our very first project introduced the white cane to Sri Lanka, with 500 canes distributed to the sight-impaired. The club then lobbied successfully for legislation enacted on 13 February 1959 as part of the Motor Traffic Act, making it an offence for motor traffic not to give safe passage to a person using a white cane.",
+      "image": "https://unsplash.com/photos/FnWt8RzR6_4/download?w=1000",
+      "beneficiaries": "The visually impaired of Sri Lanka",
+      "featured": false
+    },
+    {
+      "title": "Sri Lanka's First Eye Bank",
+      "category": "Vision",
+      "year": "1962",
+      "status": "Completed",
+      "summary": "Gifted to the National Eye Hospital, the seed of a world-renowned cornea resource.",
+      "story": "In 1962 the club gifted Sri Lanka's first Eye Bank to the National Eye Hospital. It was later supplemented by the Eye Bank of the Eye Donation Society organised by the late Lion Dr. Hudson Silva, which grew into an internationally renowned cornea resource.",
+      "image": "https://unsplash.com/photos/yUkydRRjegg/download?w=1000",
+      "beneficiaries": "Corneal-blind patients",
+      "featured": false
+    },
+    {
+      "title": "Sewing School for Young Women",
+      "category": "Empowerment",
+      "year": "Long-standing",
+      "status": "Ongoing",
+      "summary": "Training underprivileged girls in a skill that becomes a livelihood.",
+      "story": "A long-standing, continuous project of the club: our sewing school trains underprivileged young women, giving them skills, confidence and a path to independent income.",
+      "image": "https://unsplash.com/photos/VSD-vtsH0CI/download?w=1000",
+      "beneficiaries": "Underprivileged young women",
+      "featured": false
+    },
+    {
+      "title": "Health Camps & Medical Clinic",
+      "category": "Health",
+      "year": "Since our early years",
+      "status": "Ongoing",
+      "summary": "A weekly clinic staffed by our doctor members, and health camps reaching thousands.",
+      "story": "One of our earliest projects was a weekly medical clinic staffed by the doctor members of the club, assisted by lay members. Thousands more have been assisted through our numerous health camps.",
+      "image": "https://unsplash.com/photos/20Y6Ib1KCXM/download?w=1000",
+      "beneficiaries": "Thousands of patients",
+      "featured": false
+    }
+  ],
+  "upcoming": [
+    {
+      "title": "Community Eye Camp",
+      "date": "Coming soon",
+      "location": "Colombo",
+      "text": "Free eye screening and referrals for cataract surgery under the Gift of Sight programme.",
+      "link": ""
+    },
+    {
+      "title": "Lions Quiz Night",
+      "date": "Coming soon",
+      "location": "Colombo",
+      "text": "Our much-loved fundraiser returns: an evening of fellowship, fun and giving.",
+      "link": ""
+    }
+  ],
+  "leaders": [
+    {
+      "name": "Lion (Name)",
+      "role": "Club President",
+      "since": "2010",
+      "bio": "Add a short bio for the club president from the admin panel: their profession, their Lions journey and the cause closest to their heart.",
+      "photo": "https://unsplash.com/photos/pjB_MqXadzI/download?w=600"
+    },
+    {
+      "name": "Lion (Name)",
+      "role": "Immediate Past President",
+      "since": "2008",
+      "bio": "Short bio goes here. Edit it from the admin panel.",
+      "photo": "https://unsplash.com/photos/SZ5mK2PXNDM/download?w=600"
+    },
+    {
+      "name": "Lion (Name)",
+      "role": "1st Vice President",
+      "since": "2012",
+      "bio": "Short bio goes here. Edit it from the admin panel.",
+      "photo": "https://unsplash.com/photos/ONZ84gi7xr0/download?w=600"
+    },
+    {
+      "name": "Lion (Name)",
+      "role": "Club Secretary",
+      "since": "2014",
+      "bio": "Short bio goes here. Edit it from the admin panel.",
+      "photo": "https://unsplash.com/photos/nFFmv71mpV0/download?w=600"
+    },
+    {
+      "name": "Lion (Name)",
+      "role": "Club Treasurer",
+      "since": "2011",
+      "bio": "Short bio goes here. Edit it from the admin panel.",
+      "photo": "https://unsplash.com/photos/oznWXj8Hm2s/download?w=600"
+    },
+    {
+      "name": "Lion (Name)",
+      "role": "Membership Chairperson",
+      "since": "2015",
+      "bio": "Short bio goes here. Edit it from the admin panel.",
+      "photo": "https://unsplash.com/photos/WoJliyAeAO8/download?w=600"
+    },
+    {
+      "name": "Lion (Name)",
+      "role": "Service Chairperson",
+      "since": "2016",
+      "bio": "Short bio goes here. Edit it from the admin panel.",
+      "photo": "https://unsplash.com/photos/0CGUB3Gtzxk/download?w=600"
+    },
+    {
+      "name": "Lion (Name)",
+      "role": "Leo Club Advisor",
+      "since": "2018",
+      "bio": "Short bio goes here. Edit it from the admin panel.",
+      "photo": "https://unsplash.com/photos/ToqoQSH-WYQ/download?w=600"
+    }
+  ],
+  "gallery": [
+    {
+      "image": "https://unsplash.com/photos/I8zzNJZKlXQ/download?w=900",
+      "caption": "Charter Night",
+      "year": "1958",
+      "era": "1950s"
+    },
+    {
+      "image": "https://unsplash.com/photos/FnWt8RzR6_4/download?w=900",
+      "caption": "White canes for the sight-impaired",
+      "year": "1958",
+      "era": "1950s"
+    },
+    {
+      "image": "https://unsplash.com/photos/yUkydRRjegg/download?w=900",
+      "caption": "Eye Bank handover, National Eye Hospital",
+      "year": "1962",
+      "era": "1960s"
+    },
+    {
+      "image": "https://unsplash.com/photos/20Y6Ib1KCXM/download?w=900",
+      "caption": "Weekly medical clinic",
+      "year": "1960s",
+      "era": "1960s"
+    },
+    {
+      "image": "https://unsplash.com/photos/Y0D5L-qKUcw/download?w=900",
+      "caption": "Sight for 1000",
+      "year": "1990s",
+      "era": "1990s"
+    },
+    {
+      "image": "https://unsplash.com/photos/qX48w3XSfcw/download?w=900",
+      "caption": "Golden Jubilee celebrations",
+      "year": "2008",
+      "era": "2000s"
+    },
+    {
+      "image": "https://unsplash.com/photos/x4ko3InaRvE/download?w=900",
+      "caption": "Pannila water project",
+      "year": "2008",
+      "era": "2000s"
+    },
+    {
+      "image": "https://unsplash.com/photos/1qlijgPjPps/download?w=900",
+      "caption": "Entering our 60th year",
+      "year": "2017",
+      "era": "2010s"
+    },
+    {
+      "image": "https://unsplash.com/photos/sK_lCiVhDHs/download?w=900",
+      "caption": "Hope for Children",
+      "year": "2010s",
+      "era": "2010s"
+    },
+    {
+      "image": "https://unsplash.com/photos/OwLmtn2_Cmw/download?w=900",
+      "caption": "Lions and Leos, side by side",
+      "year": "Today",
+      "era": "Today"
+    }
+  ],
+  "family": [
+    {
+      "title": "The Lion Ladies",
+      "text": "The strong and silent backbone of our club and our main fundraisers. From the signature 'Eve' coffee mornings to Christmas and Avurudu sales and Colombo's first Car Boot Sale, their love has funded our service.",
+      "icon": "heart"
+    },
+    {
+      "title": "Leo Club of Colombo Host",
+      "text": "The pride of our club. Young leaders who learn by serving, carrying our values into the future.",
+      "icon": "star"
+    },
+    {
+      "title": "Lions Clubs International",
+      "text": "Part of the world's largest service club organisation: over 1.4 million members in some 46,000 clubs across more than 200 countries and areas.",
+      "icon": "globe"
+    }
+  ],
+  "join": {
+    "title": "Become a Lion",
+    "intro": "Being a Lion means turning compassion into action, alongside friends who share your values. Membership is by invitation and fellowship: tell us about yourself and a member will reach out.",
+    "benefits": [
+      {
+        "title": "Serve with purpose",
+        "text": "Hands-on projects that restore sight, bring water and change children's lives.",
+        "icon": "hands"
+      },
+      {
+        "title": "Lifelong fellowship",
+        "text": "Join a warm circle of Colombo's professionals, leaders and friends.",
+        "icon": "users"
+      },
+      {
+        "title": "Lead and grow",
+        "text": "Leadership roles, training and international Lions events.",
+        "icon": "star"
+      },
+      {
+        "title": "A global family",
+        "text": "1.4 million Lions in 200+ countries: wherever you go, there's a Lion.",
+        "icon": "globe"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Apply",
+        "text": "Send us your expression of interest with the form."
+      },
+      {
+        "title": "Meet",
+        "text": "Join a fellowship meeting and get to know our members."
+      },
+      {
+        "title": "Serve",
+        "text": "Take part in a project and see the impact first-hand."
+      },
+      {
+        "title": "Be inducted",
+        "text": "Be sponsored and proudly inducted as a Lion."
+      }
+    ]
+  },
+  "pages": {
+    "about": "https://unsplash.com/photos/ngfjlmywKIw/download?w=1400",
+    "services": "https://unsplash.com/photos/OwLmtn2_Cmw/download?w=1400",
+    "impact": "https://unsplash.com/photos/sK_lCiVhDHs/download?w=1400",
+    "leadership": "https://unsplash.com/photos/uFSuW_DWAkM/download?w=1400",
+    "gallery": "https://unsplash.com/photos/3Y2e4HSWX5M/download?w=1400",
+    "join": "https://unsplash.com/photos/kylBMLIliWM/download?w=1400",
+    "contact": "https://unsplash.com/photos/EFIR2G8-UjE/download?w=1400"
+  }
+}

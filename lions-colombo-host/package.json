@@ -1,0 +1,9 @@
+{
+  "name": "lions-colombo-host-website",
+  "private": true,
+  "description": "Official website of the Lions Club of Colombo Host — Azure Static Web Apps (Free) + GitHub",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "test": "node api/test/api.test.js"
+  }
+}

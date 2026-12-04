@@ -1,0 +1,21 @@
+{
+  "routes": [
+    { "route": "/admin", "redirect": "/admin/", "statusCode": 301 },
+    { "route": "/admin/*", "allowedRoles": ["authenticated"] },
+    { "route": "/api/manage/*", "allowedRoles": ["authenticated"] },
+    { "route": "/login", "redirect": "/.auth/login/aad?post_login_redirect_uri=/admin/" },
+    { "route": "/.auth/login/github", "statusCode": 404 },
+    { "route": "/data/*", "headers": { "Cache-Control": "no-cache" } }
+  ],
+  "responseOverrides": {
+    "401": { "redirect": "/.auth/login/aad?post_login_redirect_uri=/admin/", "statusCode": 302 },
+    "404": { "rewrite": "/404.html" }
+  },
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=()"
+  },
+  "mimeTypes": { ".json": "application/json", ".svg": "image/svg+xml", ".mp4": "video/mp4", ".webm": "video/webm" },
+  "platform": { "apiRuntime": "node:20" }
+}
