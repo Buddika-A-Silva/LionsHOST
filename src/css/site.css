@@ -440,6 +440,9 @@ section { position: relative; }
 .site-footer .social:hover { background: var(--gold); color: var(--ink); }
 .foot-bottom { margin-top: 60px; padding-top: 26px; border-top: 1px solid rgba(255, 255, 255, .12); display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: .86rem; color: #9aa6cc; }
 .foot-bottom .love { font: 700 1.3rem/1 var(--hand); color: var(--gold-2); }
+.site-credit { display: inline-flex; align-items: center; gap: 7px; color: #aeb8d8; font-size: .82rem; letter-spacing: .02em; }
+.site-credit::before { content: '✦'; color: var(--gold-2); font-size: .9rem; }
+.site-credit strong { color: var(--gold-2); font-weight: 600; }
 .admin-link { display: inline-flex; align-items: center; gap: 6px; color: #8794bf !important; font-size: .82rem; }
 .admin-link svg { width: 14px; height: 14px; }
 .to-top { position: fixed; right: 22px; bottom: 22px; width: 52px; height: 52px; border-radius: 50%; border: 0; background: var(--gold); color: var(--ink); display: grid; place-items: center; box-shadow: var(--shadow-s); opacity: 0; transform: translateY(20px); transition: all .4s var(--ease); z-index: 90; }
@@ -508,6 +511,7 @@ body:not(.ready) .site-header { opacity: 0; }
   .ov-prev, .ov-next { top: auto; bottom: 20px; margin: 0; }
   .event { flex-direction: column; }
   .brand-text strong { font-size: 1.02rem; }
+  .foot-bottom .admin-link { margin-left: auto; margin-right: 72px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }

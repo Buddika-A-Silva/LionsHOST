@@ -227,7 +227,7 @@
         <div><h4>Meet us</h4><ul><li>${esc(s.meeting)}</li><li>${esc(s.district)}</li><li>${esc(s.address)}</li></ul></div>
         <div><h4>Get involved</h4><ul><li><a href="/join.html">Become a Lion</a></li><li><a href="/services.html#upcoming">Upcoming projects</a></li><li><a href="/contact.html">Partner with us</a></li>${s.email ? `<li><a href="mailto:${esc(s.email)}">${esc(s.email)}</a></li>` : ''}</ul></div>
       </div>
-      <div class="foot-bottom"><span>© ${new Date().getFullYear()} ${esc(s.name)} · ${esc(s.motto)}</span><span class="love">made with love, for Sri Lanka</span><a class="admin-link" href="/admin/" rel="nofollow">${icon('lock')} Admin</a></div>
+      <div class="foot-bottom"><span>© ${new Date().getFullYear()} ${esc(s.name)} · ${esc(s.motto)}</span><span class="love">made with love, for Sri Lanka</span><span class="site-credit">A project by <strong>Arctic Technologies</strong></span><a class="admin-link" href="/admin/" rel="nofollow">${icon('lock')} Admin</a></div>
     </div>`;
     document.body.appendChild(footer);
     const top = document.createElement('button');
