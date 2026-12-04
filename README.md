@@ -57,15 +57,11 @@ git push -u origin main
 
 1. Azure portal → **Create a resource → Static Web App**.
 2. Plan type **Free**. Region: closest to Sri Lanka (e.g. *East Asia*).
-3. Deployment source: **Other**. This repo already includes the GitHub Action, so Azure doesn't need to add its own.
-4. After it's created, open it → **Overview → Manage deployment token** → copy the token.
-5. GitHub repo → **Settings → Secrets and variables → Actions → New secret**:
-   `AZURE_STATIC_WEB_APPS_API_TOKEN` = the token.
-6. Re-run the action (or push any commit). The site goes live at the `*.azurestaticapps.net` URL shown in Azure.
+3. Deployment source: **GitHub**. Authorize GitHub and select this repository and the `main` branch.
+4. Set the build details to *App location* `src`, *API location* `api`, and *Output location* empty.
+5. Azure creates a GitHub Actions workflow and deployment-token secret. Keep that generated workflow as the only Static Web Apps deploy workflow; this repository's workflow tests with Node 20, deploys the static files without a frontend build, and builds the API.
+6. Push to `main` (or re-run the workflow). The site goes live at the `*.azurestaticapps.net` URL shown in Azure.
    Add your own domain under **Custom domains** (free SSL).
-
-> Alternative: choose **GitHub** as the source in step 3 with *App location* `src`, *API location* `api`, *Output* empty.
-> Azure then adds its own workflow file, so delete `.github/workflows/azure-static-web-apps.yml` to avoid deploying twice.
 
 ## 3. Give the admin panel permission to save (GitHub token)
 
